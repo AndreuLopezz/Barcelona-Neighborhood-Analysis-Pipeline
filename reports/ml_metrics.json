@@ -1,0 +1,53 @@
+{
+  "gold_db": "exploitation_zone/bda_project1_gold.db",
+  "total_idealista_rows": 7717,
+  "valid_ids": 65,
+  "rows_after_valid_ids": 7433,
+  "rows_after_quality_filters": 7433,
+  "rows_after_outlier_filter": 7283,
+  "outlier_bounds_eur_m2": {
+    "p01": 1226.0864197530864,
+    "p99": 13561.90476190477
+  },
+  "feature_columns": [
+    "superficie_m2",
+    "any_construccio",
+    "pis",
+    "nombre_dormitoris",
+    "nombre_banys",
+    "antiguitat",
+    "accidents_total",
+    "accidents_torn_mati",
+    "accidents_torn_nit",
+    "accidents_torn_tarda",
+    "accidents_share_mati",
+    "accidents_share_tarda",
+    "accidents_share_nit",
+    "locals_total",
+    "sector_diversity",
+    "locals_sector_altres",
+    "locals_sector_comerc_al_detall",
+    "locals_sector_comerc_al_detall_engros",
+    "locals_sector_locals_buits_en_lloguer",
+    "locals_sector_locals_buits_en_venda",
+    "locals_sector_locals_buits_en_venda_i_lloguer",
+    "locals_sector_serveis",
+    "locals_share_top_sector",
+    "log_locals_total",
+    "accidents_per_local",
+    "accidents_per_1000_locals"
+  ],
+  "metrics_by_model": {
+    "hist_gradient_boosting": {
+      "mae": 892.1750220750822,
+      "rmse": 1279.4850825241904,
+      "r2": 0.6099997493609894
+    },
+    "random_forest": {
+      "mae": 819.3144911837077,
+      "rmse": 1237.277463441143,
+      "r2": 0.6353059839219226
+    }
+  },
+  "best_model": "random_forest"
+}

@@ -1,0 +1,39 @@
+# Configuration example
+# Copy this file to config.yaml and customize as needed
+
+# Data paths
+data:
+  landing_zone: "data/landing_zone"
+  formatted_zone: "data/formatted_zone"
+  trusted_zone: "data/trusted_zone"
+  exploitation_zone: "data/exploitation_zone"
+
+# API endpoints
+api:
+  accidents:
+    url: "https://opendata-ajuntament.barcelona.cat/data/api/action/datastore_search"
+    resource_id: "66f5e7e3-045b-4d19-b649-2eaea622ae93"
+    limit: 100000
+  
+  census:
+    url: "https://opendata-ajuntament.barcelona.cat/data/api/action/datastore_search"
+    resource_id: "38babeec-5c47-43d3-84e7-b13a4b89004f"
+    limit: 100000
+
+# Kaggle dataset
+kaggle:
+  dataset: "victorianomh/idealista-barcelona-raw-scraped-data"
+  csv_file: "clean_data.csv"
+
+# Wikidata configuration
+wikidata:
+  endpoint: "https://query.wikidata.org/sparql"
+  user_agent: "BDA-Project-UPC/1.0"
+  cache_dir: "data/exploitation_zone/wikidata_cache"
+  cache_prefix: "wikidata_barris"
+
+# Processing configuration
+processing:
+  spark_master: "local[*]"
+  similarity_threshold: 94
+  wikidata_timeout: 60
